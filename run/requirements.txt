@@ -1,0 +1,16 @@
+
+torch
+torchvision
+torchaudio
+diffusers>=0.30.0
+transformers
+accelerate
+safetensors
+Pillow
+moviepy
+opencv-python
+imageio
+imageio-ffmpeg
+gTTS
+numpy
+huggingface_hub[cli]
